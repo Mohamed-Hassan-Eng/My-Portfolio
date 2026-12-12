@@ -1599,7 +1599,7 @@ function App() {
             <div className="profile-showcase-card">
               <div className="profile-card-photo">
                 <img
-                  src="/images/portfolio.png"
+                  src="/images/portfolio.jpeg"
                   alt="Mohamed Hassan"
                   className="about-image"
                 />
