@@ -1182,7 +1182,7 @@ function ContactSection() {
                     <strong>+20 115 901 9205</strong>
                   </span>
                 </a>
-                
+
                 <a className="contact-method" href="https://github.com/Mohamed-Hassan-Eng">
                   <span className="contact-method-icon" aria-hidden="true">G</span>
                   <span className="contact-method-copy">
@@ -1228,24 +1228,8 @@ function ContactSection() {
 }
 
 function App() {
-  const [nameText, setNameText] = useState("");
   const [roleText, setRoleText] = useState("");
 
-  useEffect(() => {
-    const fullName = "MOHAMED HASSAN";
-    let index = 0;
-
-    const nameTimer = window.setInterval(() => {
-      index += 1;
-      setNameText(fullName.slice(0, index));
-
-      if (index >= fullName.length) {
-        window.clearInterval(nameTimer);
-      }
-    }, 110);
-
-    return () => window.clearInterval(nameTimer);
-  }, []);
 
   useEffect(() => {
     const roles = [
@@ -1462,10 +1446,7 @@ function App() {
 
         <div className="hero-content">
           <h1 className="hero-name">
-            {nameText}
-            {nameText !== "MOHAMED HASSAN" && (
-              <span className="name-cursor">|</span>
-            )}
+            MOHAMED HASSAN
           </h1>
 
           <div className="hero-role">
