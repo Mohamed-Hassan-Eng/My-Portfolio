@@ -109,6 +109,8 @@ const projects = [
       "A responsive movie platform with a clean interface, smooth navigation, and an easy browsing experience.",
     technologies: ["HTML", "CSS", "JavaScript", "React"],
     images: ["net1.png", "net2.png", "net3.png"],
+    live: "https://net-films-ten.vercel.app",
+    github: "https://github.com/Mohamed-Hassan-Eng/NET-FILMS",
     theme: "net"
   },
   {
@@ -125,6 +127,8 @@ const projects = [
       "LocalStorage", "Responsive Design", "RTL / LTR"
     ],
     images: ["hirfa1.png", "hirfa2.png", "hirfa3.png"],
+    live: "https://hirfa-neon.vercel.app",
+    github: "https://github.com/Mohamed-Hassan-Eng/HIRFA",
     theme: "hirfa"
   },
   {
@@ -1034,6 +1038,78 @@ function ProjectsSection() {
   );
 }
 
+
+function ServicesSection() {
+  const services = [
+    {
+      number: "01",
+      title: "Responsive Website Development",
+      description: "Modern websites that adapt smoothly to mobile, tablet and desktop screens, with a consistent experience on every device.",
+      tags: ["Responsive Layouts", "HTML & CSS", "Mobile First"]
+    },
+    {
+      number: "02",
+      title: "React Front-End Development",
+      description: "Interactive, component-based web interfaces built with React and JavaScript, focused on performance and maintainable code.",
+      tags: ["React", "JavaScript", "Reusable Components"]
+    },
+    {
+      number: "03",
+      title: "Landing Pages & Business Websites",
+      description: "Professional pages that present your brand clearly, explain your offer and guide visitors toward taking action.",
+      tags: ["Landing Pages", "Business Websites", "Clear CTAs"]
+    },
+    {
+      number: "04",
+      title: "Website UI & Redesign",
+      description: "Clean, polished interfaces that improve the look and feel of an existing website while keeping usability at the center.",
+      tags: ["UI Implementation", "Visual Polish", "User Experience"]
+    }
+  ];
+
+  return (
+    <section className="services-section" id="services">
+      <div className="services-container">
+        <div className="services-heading">
+          <span className="services-eyebrow">02 — WHAT I CAN DO</span>
+          <h2>Services<span>.</span></h2>
+          <p>
+            From a clear online presence to interactive web experiences,
+            I help turn your ideas into websites people enjoy using.
+          </p>
+        </div>
+
+        <div className="services-grid">
+          {services.map((service) => (
+            <article className="service-card" key={service.number}>
+              <div className="service-card-top">
+                <span className="service-number">{service.number}</span>
+                <span className="service-mark" aria-hidden="true">✦</span>
+              </div>
+
+              <div className="service-card-body">
+                <h3>{service.title}</h3>
+                <p>{service.description}</p>
+              </div>
+
+              <div className="service-tags">
+                {service.tags.map((tag) => (
+                  <span key={tag}>{tag}</span>
+                ))}
+              </div>
+            </article>
+          ))}
+        </div>
+
+        <div className="services-bottom">
+          <span>HAVE AN IDEA IN MIND?</span>
+          <a href="#contact">LET'S DISCUSS IT <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function SkillsTicker() {
   const tickerSkills = [...skills, ...skills];
 
@@ -1172,14 +1248,6 @@ function ContactSection() {
                   <span className="contact-method-copy">
                     <small>EMAIL</small>
                     <strong>mohamedhassan.deve@gmail.com</strong>
-                  </span>
-                </a>
-
-                <a className="contact-method" href="tel:+201159019205">
-                  <span className="contact-method-icon" aria-hidden="true">⌕</span>
-                  <span className="contact-method-copy">
-                    <small>PHONE</small>
-                    <strong>+20 115 901 9205</strong>
                   </span>
                 </a>
 
@@ -1456,8 +1524,10 @@ function App() {
           </div>
 
           <p className="hero-description">
-            I build modern, responsive and meaningful digital experiences
-            with clean code and creative thinking.
+            I design and develop modern, responsive websites and interactive
+            web experiences using React, JavaScript, HTML and CSS — helping
+            businesses present their ideas professionally and connect with
+            their customers online.
           </p>
 
           <div className="hero-actions">
@@ -1503,12 +1573,6 @@ function App() {
             </ScrollGlowText>
 
             <ScrollGlowText>
-              I'm also exploring web security in legal practice environments,
-              learning how vulnerabilities such as SQL Injection, XSS, CSRF
-              and IDOR work — and how to prevent them.
-            </ScrollGlowText>
-
-            <ScrollGlowText>
               I'm here to keep learning, challenge myself and turn every new
               idea into something real.
             </ScrollGlowText>
@@ -1546,6 +1610,8 @@ function App() {
           </div>
         </div>
       </section>
+
+      <ServicesSection />
 
       <ProjectsSection />
 
