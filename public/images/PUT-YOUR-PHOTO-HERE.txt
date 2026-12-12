@@ -1,0 +1,2 @@
+ضع صورتك الشخصية داخل هذا المجلد وسمّها profile.jpg
+المسار المطلوب: public/images/profile.jpg
